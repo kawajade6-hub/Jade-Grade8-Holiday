@@ -1,0 +1,79 @@
+:root{
+    --master-red: #F63232;
+    --master-yellow: #FEB614;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: 'Poppins', sans-serif
+}
+section{
+    scroll-margin-top: 70px;
+}
+.navbar{
+    background-color: var(--master-red);
+}
+.navbar-brand{
+    font-weight: 700;
+    border: 3px solid white;
+    border-radius: 30px;
+    padding: 2px 14px;
+}
+.section-title{
+    font-weight: 700;
+    color: var(--master-red);
+}
+.hero{
+    background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)),url('img/banner.png') center / cover;
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    color: white;
+}
+.hero h1{
+    font-size:size 3.5rem;
+    font-weight: 700;
+}
+.hero .highlight{
+    color: var(--master-yellow);
+}
+.game-card{
+    border: none;
+    border-radius: 15px;
+    overflow:hidden;
+    transition: transform 0.3, box-shadow 0.3;
+}
+.game-card img{
+    height: 220px;
+    object-fit: cover;
+}
+.btn-msingi: hover{
+    backgeound-color:var(--master-red);
+    color:white;
+    border-radius: 30px;
+}
+.btn-msingi:hover{
+    background-color: #c91f1f;
+    color: white
+}
+.stats{
+    background: locallinear-gradient(135deg, var(--master-red),var(--master-yellow));
+    color: white;
+}
+.stats h33{
+    font-size: 3rem;
+    font-weight: 700;
+}
+.join-box{
+    background-color: #F4F4F4;
+    border-radius: 20px;
+}
+.footer{
+    background-color: #222;
+    color:#ccc;
+}
+>footer a{
+    color: var(--master-yellow);
+    text decoration: none;
+}
